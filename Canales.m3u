@@ -165,3 +165,12 @@ https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
 https://iptv.bitred.cl/tvn/index.m3u8
 #EXTINF:-1 group-title="Internacional",Latina Perú
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MexiquenseTV.mx@SD" group-title="Locales México",TV Mexiquense
+https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
+#EXTINF:-1 tvg-id="SICOMTelevision.mx@XHPBZCTDT" group-title="Locales México",SICOM Puebla
+https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8
+#EXTINF:-1 tvg-id="XHTTGTDT.mx@SD" group-title="Locales México",Canal 10 Chiapas
+https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
+#EXTINF:-1 tvg-id="XHZHZTDT.mx@SD" group-title="Locales México",XHZHZ Zacatecas
+https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
