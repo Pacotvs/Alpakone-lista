@@ -151,3 +151,9 @@ https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 group-title="Deportes",Vinx TV
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+#EXTINF:-1 group-title="Películas",Cine Western
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
+#EXTINF:-1 group-title="Noticias",Euronews Español
+https://iptv.bitred.cl/euronews/index.m3u8
+#EXTINF:-1 group-title="Series",MAX Anime
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
